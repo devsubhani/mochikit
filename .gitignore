@@ -1,2 +1,4 @@
 /dist
 .project
+config.bat
+node_modules
